@@ -1,7 +1,7 @@
 # MuseumLog Terms of Service
 
 **Effective date:** July 21, 2026
-**Last updated:** August 17, 2026
+**Last updated:** November 22, 2026
 
 These Terms of Service ("Terms") are a binding agreement between you and MuseumLog, operated by Alex Zhang ("MuseumLog," "we," "us"), governing your use of the MuseumLog mobile application and related services (the "App"). By creating an account, using scanning features (including anonymously), or otherwise using the App, you agree to these Terms and to our Privacy Policy (available in the App under Profile → Privacy & Data), which is incorporated by reference.
 
@@ -79,7 +79,7 @@ We grant you a personal, limited, non-exclusive, non-transferable, revocable lic
 
 The App offers a free tier and optional paid upgrades, sold as in-app purchases processed by Apple through the App Store. The price in your local currency is always shown in the App before you buy. The current offerings are:
 
-- **MuseumLog Premium — Annual**: an **auto-renewing subscription** with a subscription period of **one (1) year** that unlocks the Premium features presented on the purchase screen (including AI artwork scanning and generated learning content). Where an introductory free trial is offered, its length is shown on the purchase screen before you subscribe. **Payment is charged to your Apple Account at confirmation of purchase (or at the end of any free trial). The subscription renews automatically for successive one-year periods at the then-current price unless you cancel at least 24 hours before the end of the current period.** You can manage or cancel the subscription at any time in your device's Settings → your Apple Account → Subscriptions; deleting the App does not cancel a subscription.
+- **MuseumLog Premium — Annual**: an **auto-renewing subscription** with a subscription period of **one (1) year** that unlocks the Premium features presented on the purchase screen (including AI artwork scanning and generated learning content). Where an introductory free trial is offered, its length is shown on the purchase screen before you subscribe. AI artwork scanning during a free trial is limited to 60 scans; once you reach that limit, scanning pauses until your paid subscription period begins, and manual logging stays available. **Payment is charged to your Apple Account at confirmation of purchase (or at the end of any free trial). The subscription renews automatically for successive one-year periods at the then-current price unless you cancel at least 24 hours before the end of the current period.** You can manage or cancel the subscription at any time in your device's Settings → your Apple Account → Subscriptions; deleting the App does not cancel a subscription.
 - **MuseumLog Premium — Lifetime**: a **one-time purchase** (not a subscription — it never renews and you are never charged again) that unlocks Premium features for as long as the App is offered.
 - **Capacity packs (+500 artworks)**: a **one-time purchase** that permanently adds 500 artwork saves to a free account's storage capacity. Packs can be purchased more than once and stack. **Purchased capacity does not expire**, and if a subscription lapses your capacity (including purchased packs) is unaffected.
 
