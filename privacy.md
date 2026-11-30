@@ -36,7 +36,7 @@ If you do not agree with this policy, do not use the App.
 ### 2.1 Information you provide
 
 - **Account information.** When you sign up with email and password, we collect your email address, a display name you choose, and your password (stored by our authentication provider in hashed form — we never see or store your plaintext password). If you sign in with **Apple** or **Google**, we receive your name and email address from that provider, subject to the choices you make in their consent screens (Apple lets you hide your email).
-- **Profile information.** An optional avatar photo, your display name, and your preferred language (one of: English, Spanish, French, German, Italian, Japanese, Portuguese, Chinese, Korean, Hindi, Dutch, Russian, Turkish, Polish).
+- **Profile information.** An optional avatar photo, your display name, and your preferred language (one of: English, Spanish, French, German, Italian, Japanese, Portuguese, Chinese, Korean, Hindi, Dutch, Russian, Turkish, Polish, Arabic, Hebrew, Persian, Urdu).
 - **Artwork photos.** Photos you take with the camera or select from your photo library to identify and log artworks, including optional label/placard photos.
 - **User content.** Artwork log entries (title, artist, year, medium, description, visit date), free-text personal notes, collections, and favorites.
 - **Communications.** Anything you send us by email or support channels.
