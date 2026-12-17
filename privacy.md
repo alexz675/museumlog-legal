@@ -1,7 +1,7 @@
 # MuseumLog Privacy Policy
 
 **Effective date:** July 21, 2026
-**Last updated:** December 16, 2026
+**Last updated:** December 17, 2026
 
 This Privacy Policy explains how MuseumLog collects, uses, shares, and protects information when you use the MuseumLog mobile application (the "App").
 
@@ -18,7 +18,7 @@ If you do not agree with this policy, do not use the App.
 - We collect your **account information** (email, name, avatar, language preference, and — if you choose one — your stated reason for using the App) when you sign up.
 - You can use core features **without creating a named account**; in that case we create an anonymous account identifier on your device.
 - When you scan an artwork, **your photo is sent to third-party AI providers** (Anthropic, OpenAI, Google Cloud) to identify the artwork. This is the core function of the App.
-- We use your **location** (only while you use the App, and only if you grant permission) to find museums near you.
+- We use your **location** (only while you use the App, and only if you grant permission) to find museums near you and, if you allow notifications, to work out on your device the city you are closest to. Only that city's name is sent to us, never your coordinates.
 - Photos you attach to your artwork log are stored on our servers. **Photo storage URLs are not currently access-restricted — treat logged photos as potentially accessible to anyone with the link.**
 - We store the content you create: artwork logs, personal notes, collections, favorites, and learning progress.
 - **Product analytics are on by default in the United States and opt-in everywhere else.** In the United States they are on unless you turn them off; elsewhere, only if you agree. When on, we collect structured usage events (which features you use and whether they worked) to improve the App. Once you sign in these are linked to your account, but they never include your photos, notes, feedback text, or location. Turning them off changes nothing else in the App, and you can do so anytime in Profile → Privacy & Data.
@@ -47,6 +47,7 @@ If you do not agree with this policy, do not use the App.
 
 - **Anonymous account identifier.** If you use scanning features before creating a full account, we create an anonymous authentication identifier for you. Content you create is tied to that identifier. If you later create a full account, that identity and its content persist under your account.
 - **Location data (with your permission).** With your consent, we access your device's approximate location while the App is in use, to find museums and art venues near you. We do not track your location in the background.
+- **Approximate home city.** If you allow notifications and have already given the App location permission, the App, at most once a day when you open it, compares your device's location with the cities in MuseumLog's catalog and, if one is within about 75 km, sends us only that city's name. Your coordinates are read on your device, used for that comparison only, and are never stored or sent. The App never asks for location permission for this. We keep the city, where it came from and when it was last updated with your notification data, and use it only to choose exhibitions and notifications about your city (for example, a weekly roundup or shows opening or closing this weekend). If we have no city from your device, we may pick one from your device's time zone when only one city in our catalog matches it. Turning off location permission stops the updates.
 - **Photo metadata (EXIF).** Photos you take or import may contain embedded metadata, including GPS coordinates and capture date. We read this metadata to infer where and when you saw an artwork, and we record the location associated with your artwork log along with how it was obtained (e.g., photo metadata, current device location, or your visit session).
 - **Usage counters.** We keep daily counts of your AI-powered requests (scans, content generation) to enforce fair-use limits and control costs. These counters are tied to your account identifier.
 - **Purchase and entitlement records.** If you buy a subscription, a lifetime upgrade, or a capacity pack, the store you buy through (Apple's App Store on iPhone, Google Play on Android) processes the payment and we never see your payment card or billing details. On iPhone, to unlock what you bought, we store a record of the App Store transaction (Apple's transaction identifier, the product purchased, whether it was a subscription or a one-time purchase, and the date we processed it) together with your account identifier, and we keep your current entitlement on your profile (plan, any subscription expiry date, and your artwork capacity). When you purchase, your account identifier is sent to Apple as the purchase's app account token so the transaction can be matched to your account; Apple also notifies our server of renewals, expirations, cancellations, and refunds for that transaction. We do not receive your name, address, or payment method from Apple. On Android, we store a record of the Google Play purchase (Google's order identifier, the purchase token, the product purchased, whether it was a subscription or a one-time purchase, and the date we processed it) together with your account identifier and keep your entitlement on your profile in the same way. When you purchase, your account identifier is attached to the purchase as Google Play's obfuscated account identifier so the purchase can be matched to your account; our server checks each purchase with Google, and Google notifies our server of renewals, cancellations, account holds, expirations, and refunds. We do not receive your name, address, or payment method from Google.
@@ -83,6 +84,7 @@ The Meta SDK described in Section 2.2 measures our own advertising only; it is n
 
 - **To provide the App's core features:** identifying artworks from your photos, saving your artwork log, syncing across sessions, showing your collections and favorites, and generating art-history content about artworks you log.
 - **To find museums near you** when you use nearby-discovery features.
+- **To send notifications you allowed,** such as exhibitions in your city this week or opening or closing this weekend, people you might want to follow, and a few tips during your first week. The only location-derived information used for this is the approximate home city described in Section 2.2 (a city name, never coordinates).
 - **To personalize** Learn content and recommendations based on your logged artworks and interactions. Recommendations also use patterns across all accounts, such as artworks that are often saved together. These patterns are computed only in aggregate, used only when at least five different accounts share them, and never show anyone's name, handle or activity to another person.
 - **To localize** the App and generated content into your preferred language.
 - **To deliver and maintain your purchases:** verifying App Store and Google Play purchases, unlocking what you bought, and keeping your entitlement current when Apple or Google reports a renewal, cancellation, or refund.
@@ -172,7 +174,7 @@ We do not sell personal information and have not sold personal information in th
 - **Usage counters** are kept as daily aggregates.
 - **Interaction logs** used for recommendations are kept for up to 400 days, then deleted automatically.
 - **Purchase and entitlement records** are retained while your account exists, so that a purchase is never granted twice and your entitlement can be restored.
-- **If your account is deleted,** your profile, artwork logs, photos' database records, notes, collections, favorites, learning data (including your daily lesson schedule and lesson content generated from your own artworks), push notification tokens, interaction logs, usage counters, and purchase records are deleted (our database is configured to cascade-delete user data when the account is removed). Backups may persist for a limited period before being overwritten in the ordinary course.
+- **If your account is deleted,** your profile, artwork logs, photos' database records, notes, collections, favorites, learning data (including your daily lesson schedule and lesson content generated from your own artworks), push notification tokens and notification data (including your approximate home city), interaction logs, usage counters, and purchase records are deleted (our database is configured to cascade-delete user data when the account is removed). Backups may persist for a limited period before being overwritten in the ordinary course.
 
 ### Accounts created without signing up
 
@@ -226,6 +228,7 @@ If you are in the EU/EEA, the data controller is **Alex Zhang, operator and data
 | Storing your artwork log, notes, photos, collections, and favorites | Performance of a contract |
 | Finding museums near you when you use nearby discovery (with your device location permission) | Performance of a contract — the feature runs only when you invoke it and have granted the permission |
 | Reading photo metadata (EXIF location and date) to tag your own log entries | Performance of a contract |
+| Working out your approximate home city on your device (only when notifications are on and location permission is already granted; only the city name is sent) to choose local exhibitions and notifications | Performance of a contract |
 | Personalizing Learn content from your in-app activity | Performance of a contract |
 | Personalizing recommendations from your in-app activity, including aggregate patterns across accounts | Legitimate interests (showing you relevant art; aggregate only, at least five accounts per pattern, nothing about you shown to others; you may object at any time, Section 14) |
 | Security, abuse prevention, and fair-use limits | Legitimate interests (protecting the service and all users; assessment available on request) |
