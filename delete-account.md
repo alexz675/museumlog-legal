@@ -1,6 +1,6 @@
 # Delete your MuseumLog account
 
-This page explains how to delete your **MuseumLog** account (developer: Alex Zhang) and what happens to your data when you do.
+This page explains how to delete your **MuseumLog** account (developer: Museum Log LLC) and what happens to your data when you do.
 
 ## How to delete your account
 

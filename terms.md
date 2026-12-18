@@ -1,9 +1,9 @@
 # MuseumLog Terms of Service
 
 **Effective date:** July 21, 2026
-**Last updated:** December 5, 2026
+**Last updated:** December 18, 2026
 
-These Terms of Service ("Terms") are a binding agreement between you and MuseumLog, operated by Alex Zhang ("MuseumLog," "we," "us"), governing your use of the MuseumLog mobile application and related services (the "App"). By creating an account, using scanning features (including anonymously), or otherwise using the App, you agree to these Terms and to our Privacy Policy (available in the App under Profile → Privacy & Data), which is incorporated by reference.
+These Terms of Service ("Terms") are a binding agreement between you and MuseumLog, operated by Museum Log LLC, an Illinois limited liability company ("MuseumLog," "we," "us"), governing your use of the MuseumLog mobile application and related services (the "App"). By creating an account, using scanning features (including anonymously), or otherwise using the App, you agree to these Terms and to our Privacy Policy (available in the App under Profile → Privacy & Data), which is incorporated by reference.
 
 If you do not agree, do not use the App.
 
@@ -131,7 +131,7 @@ You agree to indemnify and hold us harmless from claims, damages, and expenses (
 
 ## 15. Governing law and disputes
 
-These Terms are governed by the laws of the State of California, United States, without regard to conflict-of-laws rules. Any dispute arising from these Terms or the App will be resolved in a court of competent jurisdiction located in California, except where mandatory law gives you the right to bring proceedings where you live. Nothing in this section deprives you of mandatory consumer protections of your country of residence, and if you are a consumer in the EU/EEA you may also bring proceedings in your member state.
+These Terms are governed by the laws of the State of Illinois, United States, without regard to conflict-of-laws rules. Any dispute arising from these Terms or the App will be resolved in a court of competent jurisdiction located in Champaign County, Illinois, except where mandatory law gives you the right to bring proceedings where you live. Nothing in this section deprives you of mandatory consumer protections of your country of residence, and if you are a consumer in the EU/EEA you may also bring proceedings in your member state.
 
 ## 16. Apple App Store terms
 
@@ -147,5 +147,5 @@ These Terms, together with the Privacy Policy, are the entire agreement between 
 
 ## 19. Contact
 
-MuseumLog (operated by Alex Zhang)
+MuseumLog (operated by Museum Log LLC, Champaign, Illinois)
 museumlog.app@gmail.com

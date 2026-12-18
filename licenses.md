@@ -1,6 +1,6 @@
 # Legal, Licenses, and Attributions
 
-**Last updated:** July 22, 2026
+**Last updated:** December 18, 2026
 
 MuseumLog is built on open data, open-source software, and museum open-access programs. This page lists the attributions and license notices that apply to content and services used in the App.
 
@@ -33,5 +33,5 @@ Apple, the Apple logo, TestFlight, and App Store are trademarks of Apple Inc. Go
 
 ## Contact
 
-MuseumLog (operated by Alex Zhang)
+MuseumLog (operated by Museum Log LLC, Champaign, Illinois)
 museumlog.app@gmail.com
