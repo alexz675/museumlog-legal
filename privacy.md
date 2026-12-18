@@ -1,11 +1,11 @@
 # MuseumLog Privacy Policy
 
 **Effective date:** July 21, 2026
-**Last updated:** December 17, 2026
+**Last updated:** December 18, 2026
 
 This Privacy Policy explains how MuseumLog collects, uses, shares, and protects information when you use the MuseumLog mobile application (the "App").
 
-**Data controller:** Alex Zhang, operator and data controller for MuseumLog, based in California, United States. Contact: museumlog.app@gmail.com.
+**Data controller:** Museum Log LLC, an Illinois limited liability company based in Champaign, Illinois, United States, operator and data controller for MuseumLog. Contact: museumlog.app@gmail.com.
 
 **Where the App is offered:** the App is offered in the **United States**, in the countries of the **European Union / European Economic Area**, in the **United Kingdom**, and in **Switzerland**. Section 9 describes your rights under the GDPR, the UK GDPR, and the Swiss Federal Act on Data Protection (FADP), and the legal bases we rely on.
 
@@ -222,7 +222,7 @@ Depending on where you live, you may have rights to access, correct, delete, or 
 
 ### 9.1 European Union / EEA (GDPR)
 
-If you are in the EU/EEA, the data controller is **Alex Zhang, operator and data controller for MuseumLog** (contact details in Section 14). We rely on the following legal bases for each processing purpose:
+If you are in the EU/EEA, the data controller is **Museum Log LLC, operator and data controller for MuseumLog** (contact details in Section 14). We rely on the following legal bases for each processing purpose:
 
 | Processing purpose | Legal basis |
 | --- | --- |
@@ -248,7 +248,7 @@ We are assessing the appointment of an **EU representative under GDPR Article 27
 
 ### 9.2 United Kingdom (UK GDPR)
 
-If you are in the United Kingdom, the same rights and legal bases described in Section 9.1 apply under the **UK GDPR** and the Data Protection Act 2018, with Alex Zhang as controller. You may lodge a complaint with the **Information Commissioner's Office (ICO)** — ico.org.uk. Transfers of your data to the United States are protected as described in Section 12, including the UK Addendum / UK extension mechanisms.
+If you are in the United Kingdom, the same rights and legal bases described in Section 9.1 apply under the **UK GDPR** and the Data Protection Act 2018, with Museum Log LLC as controller. You may lodge a complaint with the **Information Commissioner's Office (ICO)** — ico.org.uk. Transfers of your data to the United States are protected as described in Section 12, including the UK Addendum / UK extension mechanisms.
 
 ### 9.3 Switzerland (FADP)
 
@@ -306,7 +306,7 @@ We may update this policy from time to time. Material changes will be communicat
 
 ## 14. Contact
 
-Alex Zhang, operator and data controller for MuseumLog
+Museum Log LLC, operator and data controller for MuseumLog
 museumlog.app@gmail.com
 
 EU representative (GDPR Article 27) and UK representative (UK GDPR Article 27): appointment in progress; details will be published here.
