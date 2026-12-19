@@ -1,7 +1,7 @@
 # MuseumLog Terms of Service
 
 **Effective date:** July 21, 2026
-**Last updated:** December 18, 2026
+**Last updated:** December 19, 2026
 
 These Terms of Service ("Terms") are a binding agreement between you and MuseumLog, operated by Museum Log LLC, an Illinois limited liability company ("MuseumLog," "we," "us"), governing your use of the MuseumLog mobile application and related services (the "App"). By creating an account, using scanning features (including anonymously), or otherwise using the App, you agree to these Terms and to our Privacy Policy (available in the App under Profile → Privacy & Data), which is incorporated by reference.
 
@@ -40,19 +40,42 @@ The App relies on machine-learning systems that are **probabilistic and imperfec
 "Your Content" means photos you submit, notes, log entries, collections, and any other material you create in the App.
 
 - **You own Your Content.** These Terms do not transfer ownership to us.
-- **License to us.** You grant us a worldwide, non-exclusive, royalty-free license to host, store, reproduce, process, transmit, display (to you, and — for community reviews and replies you choose to publish — to other users of the App as described below), and create derivative works of Your Content **solely as needed to operate, provide, secure, and improve the App** — including transmitting your photos to the third-party AI and infrastructure providers identified in the Privacy Policy for recognition and processing. This license ends when Your Content is deleted, except for residual copies in backups for a limited period and content we must retain by law.
+- **License to us.** You grant us a worldwide, non-exclusive, royalty-free license to host, store, reproduce, process and transmit Your Content, and to make the technical changes needed to show it (such as resizing, compressing, or cropping a preview, never altering the artwork it shows), **solely as needed to operate, provide, secure, and improve the App**, including transmitting your photos to the third-party AI and infrastructure providers identified in the Privacy Policy for recognition and processing. We may let those providers use Your Content only to do that work for us.
+- **License to show what you share.** For Your Content that is shown to other people under the App's community features and your settings, you also grant us a worldwide, non-exclusive, royalty-free license to display it, inside the App, to the people and in the places the Privacy Policy (Section 5A) and your settings describe: for example your profile, visit cards, posts, the community feed, museum, exhibition and artwork pages, and the map. This license lasts only while the item is shared: it ends for an item when you hide or delete it, switch off the setting that shares it, make your profile Private where that removes it from view, or delete your account.
+- **When the licenses end.** These licenses end when Your Content is deleted, except for residual copies in backups for a limited period, records we must keep to handle a copyright notice, a safety report or another legal claim, and content we must retain by law. We do not get a right to sell Your Content, to use it in advertising, or to license it to museums or other third parties.
 - **Your responsibilities.** You represent that you have the necessary rights to submit Your Content, and that it does not violate law or third-party rights. In particular:
   - **Museum photography rules are your responsibility.** Many museums restrict photography of some or all works. You are solely responsible for complying with the photography policies of any venue and with applicable copyright law when photographing artworks (some exhibited works are still under copyright).
+  - **A photo of an artwork does not give you rights in the artwork.** Many works, especially by living artists or artists who died within the last 70 years, are protected by copyright, and in some countries photos of works in public places may not be shared on a commercial service. Share photos of such works only where the law and the venue allow it. We may limit how a photo is shown, hide it, or remove it when we believe it is needed to respect an artist's rights.
   - Do not submit photos of identifiable people without their consent, and do not submit unlawful, infringing, or abusive content.
-- **Content visible to other users.** One part of the App publishes Your Content to other people: **community reviews and replies**, which you may choose to publish on an artwork page (and which may also be surfaced in the App's Discover area). Reviews you keep private, and your personal notes, are never shown to anyone else. Feedback you submit through the in-app feedback form goes **privately to us** and is not published to other users.
+- **Content visible to other users.** Some parts of the App show Your Content to other people: your community profile, visit cards with the photos of works that passed the photo check, posts, reviews, replies, recommendations and contributions. What is shown, to whom, and how to hide it are described in the Privacy Policy (Section 5A). Your personal notes and anything you keep private are never shown to anyone else. Feedback you submit through the in-app feedback form goes **privately to us** and is not published to other users.
 
-  Published reviews and replies are visible to **all signed-in users** and are displayed **without your name**. Do not post personal data (yours or anyone else's), or content that is unlawful, offensive, infringing, or spam. We may remove any review or reply and may restrict posting for violations. You can report content or hide a contributor in the App; we review reports and remove violating content.
+  Do not share personal data (yours or anyone else's), or content that is unlawful, offensive, infringing, or spam. We may remove any content you share and may restrict sharing for violations. You can report content or block a member in the App; we review reports and remove violating content.
+
+- **Respecting the artists.** When we show a photo of an artwork to other people we name the artist and the title when the work is identified, and we do not alter the work shown beyond the technical changes above. If you are an artist, an estate or a rights society and want photos of your works credited, shown differently or removed, write to us (Section 5A).
 
 - **No tolerance for objectionable content or abusive behavior.** There is **no tolerance** for objectionable content or abusive users anywhere in the App. Objectionable content includes content that is unlawful; hateful or that harasses, threatens, degrades, or targets a person or group on the basis of race, ethnicity, national origin, religion, sex, gender, gender identity, sexual orientation, age, disability, or any other protected characteristic; sexually explicit material; content that encourages self-harm or violence; content that discloses another person's private information; and spam or deceptive content.
 
   This is about **how** you address other people, not about **what art is about**. MuseumLog is an app for discussing art, and art depicts nudity, violence, religion, sexuality, and death. Writing seriously about such a work is not objectionable content; using a review to abuse, threaten, or harass someone is.
 
   We may remove content and suspend or terminate accounts that violate this section, at our discretion and without notice. **We aim to review reports promptly and to act on violating content within 72 hours of a report, and usually much sooner.** To report content or a user, use the report control in the App or email museumlog.app@gmail.com.
+
+## 5A. Copyright complaints
+
+We respect the rights of artists, photographers and other rights holders, and we respond to copyright notices under the U.S. Digital Millennium Copyright Act (17 U.S.C. 512), the EU Digital Services Act and other applicable law.
+
+**Sending a notice.** If you believe content in the App infringes a copyright you own or represent, use the report control on the content (reason "Copyright") or write to our copyright agent:
+
+Museum Log LLC, Attn: Copyright Agent, Champaign, Illinois, United States
+Email: museumlog.app@gmail.com (subject line "Copyright notice")
+Our full postal address and telephone number are listed in the U.S. Copyright Office's directory of designated agents.
+
+A notice should include: (1) your name, address, telephone number and email; (2) the work you believe is infringed; (3) the content you want removed and where it appears in the App (a username, a screenshot, or a description precise enough for us to find it); (4) a statement that you have a good-faith belief that the use is not authorized by the rights holder, its agent or the law; (5) a statement that the information in the notice is accurate and, under penalty of perjury, that you are the rights holder or authorized to act for them; and (6) your physical or electronic signature. Someone who knowingly misrepresents that content is infringing may be liable for damages.
+
+**What we do.** When we receive a complete notice we remove the content or disable access to it, including the public copy of the photo, and tell the member who shared it, with the reasons for our decision and a copy or summary of the notice. We may ask for missing information before acting on an incomplete notice. An in-app report alone does not remove content; a person reviews it.
+
+**Counter-notice.** If your content was removed and you believe that was a mistake or a misidentification, you can send our copyright agent a counter-notice with: (1) your name, address, telephone number and email; (2) the content that was removed and where it appeared; (3) a statement, under penalty of perjury, that you have a good-faith belief the content was removed as a result of mistake or misidentification; (4) your consent to the jurisdiction of the U.S. federal district court for your address (or, if you are outside the United States, any judicial district in which we may be found), and that you will accept service of process from the person who sent the notice; and (5) your signature. We forward the counter-notice to the person who sent the notice and may restore the content 10 to 14 business days later unless they tell us they have started a court action.
+
+**Repeat infringers.** We remove the ability to share from members who repeatedly share infringing content, and may terminate their accounts. A notice counts against an account unless it was withdrawn or a counter-notice succeeded.
 
 ## 6. Third-party content and services
 
@@ -110,7 +133,7 @@ If you send us feedback or suggestions, you grant us a perpetual, irrevocable, r
 ## 11. Termination
 
 - **By you:** stop using the App and/or delete your account at any time (see the Privacy Policy for deletion).
-- **By us:** we may suspend or terminate your access at any time, with or without notice, if you violate these Terms, create risk or legal exposure for us, or if we discontinue the App. Where practicable, we will provide reasonable notice.
+- **By us:** we may suspend or terminate your access at any time, with or without notice, if you violate these Terms (including the repeat-infringer rule in Section 5A), create risk or legal exposure for us, or if we discontinue the App. Where practicable, we will provide reasonable notice.
 - Sections that by their nature should survive termination (including Sections 4–7 licenses/disclaimers as applied to prior use, and 12–15) survive.
 
 ## 12. Disclaimers

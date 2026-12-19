@@ -1,7 +1,7 @@
 # MuseumLog Privacy Policy
 
 **Effective date:** July 21, 2026
-**Last updated:** December 18, 2026
+**Last updated:** December 19, 2026
 
 This Privacy Policy explains how MuseumLog collects, uses, shares, and protects information when you use the MuseumLog mobile application (the "App").
 
@@ -162,6 +162,7 @@ We share personal information only:
 - **In a business transfer**, such as a merger or acquisition, in which case this policy will continue to apply to previously collected data.
 - **With your direction**, if you explicitly share content.
 - **Community reviews and replies.** If you publish a review or reply on an artwork page, its text is visible to all signed-in users of the App (and may be surfaced in the App's Discover area). Reviews and replies are displayed **without your name or profile**; internally each remains linked to your account for moderation, fair-use limits, and handling of reports. Feedback you submit through the in-app form is **not** published to other users — it goes privately to us.
+- **Copyright notices.** If you send a copyright notice or counter-notice (Terms of Service, Section 5A), we keep it to handle the claim and may send a copy, including your name and contact details, to the member whose content it concerns or to the person who sent the notice, as the law on copyright notices requires.
 
 **Important note on photos:** artwork photos attached to your log are stored in a storage bucket whose URLs are publicly readable. This means anyone who obtains a photo's URL can view that photo without logging in. Photo URLs are long and randomized, but you should not attach photos you would not want to be publicly accessible.
 

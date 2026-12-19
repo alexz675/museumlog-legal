@@ -1,6 +1,6 @@
 # Legal, Licenses, and Attributions
 
-**Last updated:** December 18, 2026
+**Last updated:** December 19, 2026
 
 MuseumLog is built on open data, open-source software, and museum open-access programs. This page lists the attributions and license notices that apply to content and services used in the App.
 
@@ -21,7 +21,9 @@ Artwork identifications and descriptions in the App are AI-generated from source
 
 ## Photographs of artworks
 
-Photos you take remain yours. Note that photographing artworks may be restricted by the exhibiting venue, and some exhibited works are themselves protected by copyright. You are responsible for complying with venue policies and applicable law (see Terms of Service, Section 5).
+Photos members take remain theirs. Many artworks shown in those photos are themselves protected by copyright, which belongs to the artist or their estate. When we show a member's photo of an artwork to other people we name the artist and the title when the work is identified, and we do not alter the work shown. Photographing artworks may also be restricted by the exhibiting venue; members are responsible for following venue rules and applicable law (see Terms of Service, Section 5).
+
+If you are an artist, an estate or a rights society, see Terms of Service, Section 5A, to send a copyright notice or to ask us to credit, show differently or remove photos of your works.
 
 ## Open-source software
 
