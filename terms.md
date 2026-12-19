@@ -65,9 +65,10 @@ We respect the rights of artists, photographers and other rights holders, and we
 
 **Sending a notice.** If you believe content in the App infringes a copyright you own or represent, use the report control on the content (reason "Copyright") or write to our copyright agent:
 
-Museum Log LLC, Attn: Copyright Agent, Champaign, Illinois, United States
+Museum Log LLC, Attn: Copyright Agent (Alex Zhang)
+913 S Third St, Champaign, IL 61820, United States
+Telephone: +1 408 898 8207
 Email: museumlog.app@gmail.com (subject line "Copyright notice")
-Our full postal address and telephone number are listed in the U.S. Copyright Office's directory of designated agents.
 
 A notice should include: (1) your name, address, telephone number and email; (2) the work you believe is infringed; (3) the content you want removed and where it appears in the App (a username, a screenshot, or a description precise enough for us to find it); (4) a statement that you have a good-faith belief that the use is not authorized by the rights holder, its agent or the law; (5) a statement that the information in the notice is accurate and, under penalty of perjury, that you are the rights holder or authorized to act for them; and (6) your physical or electronic signature. Someone who knowingly misrepresents that content is infringing may be liable for damages.
 
