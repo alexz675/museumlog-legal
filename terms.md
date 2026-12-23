@@ -1,7 +1,7 @@
 # MuseumLog Terms of Service
 
 **Effective date:** July 21, 2026
-**Last updated:** December 19, 2026
+**Last updated:** December 23, 2026
 
 These Terms of Service ("Terms") are a binding agreement between you and MuseumLog, operated by Museum Log LLC, an Illinois limited liability company ("MuseumLog," "we," "us"), governing your use of the MuseumLog mobile application and related services (the "App"). By creating an account, using scanning features (including anonymously), or otherwise using the App, you agree to these Terms and to our Privacy Policy (available in the App under Profile → Privacy & Data), which is incorporated by reference.
 
@@ -115,17 +115,19 @@ Additional purchase terms:
 - **Billing and refunds are handled by the Store** under its own terms; we do not process payments and cannot issue refunds directly. To request a refund, use Apple's refund process (reportaproblem.apple.com) for App Store purchases, or Google Play's refund process (play.google.com, Order history) for Google Play purchases. If a Store refunds a purchase, the corresponding entitlement is removed: a refunded subscription or lifetime purchase ends Art Lover access, and a refunded manual logging purchase ends that unlock. Content you already logged always remains viewable.
 - If we retire a paid feature or the App itself, mandatory consumer-protection rights in your jurisdiction are unaffected.
 
-### Invite friends credits
+### Invite friends rewards
 
-When the App offers it, you can invite friends to MuseumLog with your personal invite link or code and earn credits.
+When the App offers it, you can invite friends to MuseumLog with your personal invite link or code and earn rewards: credits and, for some accounts, unlocked features.
 
-- **What credits do.** One credit lets the App automatically identify one photo you import from your camera roll (Auto identification). Credits are used only for camera-roll imports and only after your free monthly Auto identifications are used up. Art Lover members do not use credits. If an identification fails, its credit is returned.
-- **How you earn them.** You earn credits when a friend you invited creates a new MuseumLog account, verifies it (by confirming their email or by signing in with Apple or Google), and logs their first artwork. Each friend counts once, and you can earn credits for at most 5 friends. A friend who joins with your code may also receive welcome credits. The App shows the current number of credits per friend when you invite.
-- **Inviting is optional.** You never have to invite anyone to use any part of the App. You send invites yourself through your device's share sheet; we do not read your contacts. Only invite people you know who may want to hear about the App.
-- **No cash value.** Credits have no cash or monetary value. They cannot be sold, transferred to another account, or exchanged for money, a subscription, or any other purchase, and they are not refundable.
-- **Changes and ending.** We may change the number of credits, the limit on friends, or these rules, or end the invite program, at any time. If the program ends, unused credits may stop working. Credits already used stay used, and nothing you logged is affected.
-- **Abuse.** Inviting yourself, using second accounts, fake or automated accounts, accounts made only to collect credits, or any other way around these rules is not allowed. Only one account per device can earn or receive credits. If we find abuse, we may withhold or remove credits, including credits already earned, and may take action under Sections 7 and 11.
-- **Privacy.** An invite code does not show anyone other than you and the friend who uses it who invited whom. We keep a record of which account invited which, and of the devices involved, to grant credits and prevent abuse.
+- **When a friend counts.** A friend counts when they create a new MuseumLog account with your invite, verify it (by confirming their email or by signing in with Apple or Google), and log their first artwork or start their first museum visit. Each friend counts once, and you can earn rewards for at most 5 friends.
+- **Credits.** One credit lets the App automatically identify one photo you import from your camera roll (Auto identification). Credits are used only for camera-roll imports and only after your free monthly Auto identifications are used up, or after the scans included in a free month of Art Lover (below) are used up. Paying Art Lover members do not use credits. If an identification fails, its credit is returned. Credits expire, currently 30 days after they are added. A friend who joins with your code may also receive welcome credits.
+- **Unlocked features.** On accounts created on or after the date we introduce feature unlocks, some features of the free tier are locked at first and open as friends count. The App shows which features these are and how many friends each one takes. They are also included in Art Lover, so you can use them without inviting anyone by subscribing. If your account was created before that date, this does not lock anything you already had. A feature you have unlocked stays unlocked for as long as the App offers it, except as described under "Abuse" below.
+- **Free month of Art Lover.** One of the unlocks may be a free month of Art Lover. It starts when you tap to start it, lasts one month, and can be used once per account. It is not a subscription: it ends by itself, it does not renew, and you are not charged. It includes up to 60 AI artwork scans. If you already have Art Lover, you can start it after your plan ends.
+- **Inviting is optional.** You never have to invite anyone to have an account, log artworks, or keep and view what you logged. You send invites yourself through your device's share sheet; we do not read your contacts to send invites. Only invite people you know who may want to hear about the App.
+- **No cash value.** Credits, unlocked features and the free month have no cash or monetary value. They cannot be sold, transferred to another account, or exchanged for money, a subscription, or any other purchase, and they are not refundable.
+- **Changes and ending.** We may change the rewards, the number of friends each one takes, the limit on friends, or these rules, or end the invite program, at any time. If the program ends, unused credits may stop working. Credits already used stay used, and nothing you logged is affected.
+- **Abuse.** Inviting yourself, using second accounts, fake or automated accounts, accounts made only to collect rewards, or any other way around these rules is not allowed. Only one account per device can earn or receive rewards. If we find abuse, we may withhold or remove rewards, including rewards already earned, and may take action under Sections 7 and 11.
+- **Privacy.** An invite code does not show anyone other than you and the friend who uses it who invited whom. We keep a record of which account invited which, and of the devices involved, to grant rewards and prevent abuse.
 
 ## 10. Feedback
 
